@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TODO",
+    "description": "A personal TODO list shared across conversations: add a title and an optional multi-line description on the TODO page in the left sidebar. Manual TODOs are not tied to a workspace; TODOs added from a conversation inherit that conversation's workspace, and the composer picker lists the current workspace's TODOs first. Data stays on this machine in ~/.dsh/dsh-todo/todos.json."
+  }
+}
